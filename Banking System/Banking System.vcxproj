@@ -126,6 +126,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="db_transaction.cpp" />
     <ClCompile Include="db_utils.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="user.cpp" />
